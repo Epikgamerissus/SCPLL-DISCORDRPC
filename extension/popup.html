@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Discord Status</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><img src="icons/icon-48.png" alt="" width="28" height="28"><h1 id="game">Discord Status</h1></header>
+<section id="status" class="status" role="status" aria-live="polite"><strong id="headline">Checking…</strong><p id="detail"></p><a id="download" target="_blank" rel="noopener" hidden>Download the helper</a></section>
+<section id="preview" class="preview" hidden><div class="label">Shown on your profile</div><div id="preview-details"></div><div id="preview-state"></div></section>
+<section id="setup" class="setup" hidden>
+ <label for="client-id">Discord application ID</label>
+ <div class="row"><input id="client-id" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="e.g. 123456789012345678" maxlength="20"><button id="save-id" type="button">Save</button></div>
+ <p id="id-note" class="note">From the Discord Developer Portal: your application, General Information.</p>
+</section>
+<section class="options">
+ <label><input type="checkbox" id="enabled"> Show my game status on Discord</label>
+ <label><input type="checkbox" id="showServer"> Show the server name</label>
+ <label><input type="checkbox" id="showPlayers"> Show the player count</label>
+ <label><input type="checkbox" id="showButton"> Add a "Play" button for friends</label>
+</section>
+<script src="popup.js" type="module"></script>
+</body>
+</html>
