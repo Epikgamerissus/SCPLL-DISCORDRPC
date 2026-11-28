@@ -1,0 +1,20 @@
+# Keys: the extension's private key and anything like it never go into version control.
+private/
+*.pem
+*.key
+*.crx
+.env
+
+# Build output
+helper/bin/
+dist/
+*.zip
+*.zip.sha256
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+node_modules/
+__pycache__/
