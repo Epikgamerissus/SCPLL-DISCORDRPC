@@ -1,0 +1,9 @@
+{
+  "name": "net.scplegacylab.discord_status",
+  "description": "SCP: Legacy Laboratory Discord status helper",
+  "path": "scpll-discord-helper.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ckioegjgceepppndcpginpdggakaoiok/"
+  ]
+}
